@@ -29,9 +29,9 @@ REQUIRED_FILES = [
     "quran-android/android/gradle.properties",
     "quran-android/android/app/build.gradle",
     "quran-android/android/app/src/main/AndroidManifest.xml",
-    "quran-android/android/app/src/main/java/com/quran/islamsobhi/MainActivity.java",
-    "quran-android/android/app/src/main/java/com/quran/islamsobhi/QuranLocalServer.java",
-    "quran-android/android/app/src/test/java/com/quran/islamsobhi/QuranLocalServerTest.java",
+    "quran-android/android/app/src/main/java/com/modelsoft/quran/MainActivity.java",
+    "quran-android/android/app/src/main/java/com/modelsoft/quran/QuranLocalServer.java",
+    "quran-android/android/app/src/test/java/com/modelsoft/quran/QuranLocalServerTest.java",
     "quran-android/android/app/src/main/assets/data/reader.json",
     "quran-android/android/app/src/main/assets/assets/AmiriQuran-Regular.ttf",
 ]

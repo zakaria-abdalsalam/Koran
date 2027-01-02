@@ -37,8 +37,8 @@ REQUIRED_FILES = (
     "quran-android/android/build.gradle",
     "quran-android/android/app/build.gradle",
     "quran-android/android/app/src/main/AndroidManifest.xml",
-    "quran-android/android/app/src/main/java/com/quran/islamsobhi/MainActivity.java",
-    "quran-android/android/app/src/main/java/com/quran/islamsobhi/QuranLocalServer.java",
+    "quran-android/android/app/src/main/java/com/modelsoft/quran/MainActivity.java",
+    "quran-android/android/app/src/main/java/com/modelsoft/quran/QuranLocalServer.java",
     "quran-android/scripts/sync_assets.py",
     "quran-android/scripts/optimize_assets.py",
 )

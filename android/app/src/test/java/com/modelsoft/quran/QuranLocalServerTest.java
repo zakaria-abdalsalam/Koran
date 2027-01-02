@@ -1,4 +1,4 @@
-package com.quran.islamsobhi;
+package com.modelsoft.quran;
 
 import org.junit.After;
 import org.junit.Before;

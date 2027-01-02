@@ -1,4 +1,4 @@
-package com.quran.islamsobhi;
+package com.modelsoft.quran;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;

@@ -1,4 +1,4 @@
-package com.quran.islamsobhi;
+package com.modelsoft.quran;
 
 import android.app.Application;
 import android.content.SharedPreferences;

@@ -1,4 +1,4 @@
-package com.quran.islamsobhi;
+package com.modelsoft.quran;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;

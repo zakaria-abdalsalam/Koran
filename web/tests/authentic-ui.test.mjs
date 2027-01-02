@@ -82,7 +82,7 @@ test('design-mobile.css uses single ivory paper #faf6ee with no themes and expli
 });
 
 test('MainActivity and styles.xml lock native system bars to ivory paper #FAF6EE without themes', () => {
-    const java = read(path.join(androidRoot, 'android/app/src/main/java/com/quran/islamsobhi/MainActivity.java'));
+    const java = read(path.join(androidRoot, 'android/app/src/main/java/com/modelsoft/quran/MainActivity.java'));
     assertNoThemeArtifacts(java, 'MainActivity.java');
     assert.match(java, /#FAF6EE/, 'Expected ivory paper #FAF6EE in MainActivity.java');
     assert.match(java, /setStatusBarColor/, 'Expected status bar color locked in MainActivity.java');
